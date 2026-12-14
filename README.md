@@ -7,7 +7,7 @@ flights you follow.
 ![Aircraft over Madrid](https://raw.githubusercontent.com/jfvilas/flightmap/master/docs/screenshots/map.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
-- Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/flightmap`)
+- Plugin source: https://github.com/jfvilas/flightmap
 - npm: `@jfvilas/kwirth-plugin-flightmap`
 - Map tiles © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
 

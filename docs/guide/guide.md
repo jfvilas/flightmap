@@ -3,7 +3,7 @@
 > **Type:** Plugin (channel)<br>
 > **Package:** `@jfvilas/kwirth-plugin-flightmap`<br>
 > **Marketplace:** `https://raw.githubusercontent.com/jfvilas/kwirth/master/manifest.json`<br>
-> **Requires:** the [flight-status provider](../../../../providers/flight-status) (`@jfvilas/kwirth-provider-flight-status`)<br>
+> **Requires:** the [flight-status provider](https://github.com/jfvilas/flight-status) (`@jfvilas/kwirth-provider-flight-status`)<br>
 > **Icon:** ✈️
 
 ## Overview
@@ -80,4 +80,4 @@ The **list** on the right puts the flights you follow first — with *Not in the
 ## Related
 
 - [Flight Map reference](reference.md) — instance configuration and messages.
-- [flight-status provider](../../../../providers/flight-status/README.md) — sources, quotas and credentials.
+- [flight-status provider](https://github.com/jfvilas/flight-status/blob/master/README.md) — sources, quotas and credentials.
