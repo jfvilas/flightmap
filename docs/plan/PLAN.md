@@ -1,14 +1,14 @@
 # Flight Map — PLAN
 
-> **Status: OPEN.** S1 built and tried on a local Kwirth (0.6.94, kind) installed from a `.tgz`; not published
-> to npm yet. It closes the *"a consumer that draws it on a map"* item of the
-> [flight-status provider backlog](../../../../providers/flight-status/docs/plan/BACKLOG.md).
+> **Status: CLOSED.** S1 delivered and published: `@jfvilas/kwirth-plugin-flightmap` on npm (0.1.5 the latest, in
+> the jfvilas marketplace). What is left is the backlog below. It closes the *"a consumer that draws it on a map"*
+> item of the [flight-status provider backlog](https://github.com/jfvilas/flight-status/blob/master/docs/plan/BACKLOG.md).
 
 ## Streams
 
 | stream | delivery | status |
 |---|---|---|
-| S1 | Flight Map end to end | 🟡 `0.1.2`: harness 23, e2e 12 cases written, QA by hand on a local Kwirth; npm publish pending |
+| S1 | Flight Map end to end | ✅ `0.1.2`: harness 23, e2e 12 cases, QA by hand on a local Kwirth; published (0.1.5 the latest) |
 
 ## What the reconnaissance established
 
@@ -42,6 +42,6 @@
 
 ## Backlog
 
-- Publish to npm and tag `plugin/flightmap@0.1.2`.
+- ~~Publish to npm and tag `plugin/flightmap@0.1.2`.~~ Done: published, 0.1.5 the latest.
 - Trails: the last positions of the followed flights.
 - Change the area by dragging the map, with `updateSubscription`, without restarting the channel.
