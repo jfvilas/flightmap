@@ -4,7 +4,7 @@ The aircraft flying over an area, live on a map inside a [Kwirth](https://kwirth
 pointing along its track and coloured by altitude, a list beside the map, and route and delays for the
 flights you follow.
 
-![Aircraft over Madrid](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/flightmap/docs/screenshots/map.png)
+![Aircraft over Madrid](https://raw.githubusercontent.com/jfvilas/flightmap/master/docs/screenshots/map.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
 - Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/flightmap`)
@@ -66,11 +66,11 @@ browser to `tile.openstreetmap.org`.
 
 The setup, with the Madrid area and its cost:
 
-![Setup](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/flightmap/docs/screenshots/setup.png)
+![Setup](https://raw.githubusercontent.com/jfvilas/flightmap/master/docs/screenshots/setup.png)
 
 An aircraft selected:
 
-![Selected](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/flightmap/docs/screenshots/selected.png)
+![Selected](https://raw.githubusercontent.com/jfvilas/flightmap/master/docs/screenshots/selected.png)
 
 ## Building
 
